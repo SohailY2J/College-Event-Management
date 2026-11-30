@@ -8,3 +8,9 @@ Description: Dance, music and cultural programs.
 
 3. Sports Day
 Description: Indoor and outdoor sports competitions.
+
+4. Workshop
+Description: Programming and technical skill development.
+
+5. Seminar
+Description: Expert talks on technology and career development.

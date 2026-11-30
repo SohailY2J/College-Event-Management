@@ -25,4 +25,5 @@ student registrations, and event schedules.
 \- GitHub
 
 \- Markdown
-
+Project Development Team:
+MCA Students, Amity University Bengaluru.

@@ -1,0 +1,6 @@
+Event Registration Details
+
+Student Name: Sohail
+Register Number: MCA001
+Event Name: Technical Fest
+Registration Date: 30 November 2026

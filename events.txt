@@ -1,0 +1,10 @@
+College Events
+
+1. Technical Fest
+Description: Technical competitions and coding activities.
+
+2. Cultural Fest
+Description: Dance, music and cultural programs.
+
+3. Sports Day
+Description: Indoor and outdoor sports competitions.

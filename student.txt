@@ -1,0 +1,21 @@
+Student Registration Details
+
+1. Name: Sohail
+Register Number: MCA001
+Event: Technical Fest
+
+2. Name: Rahul
+Register Number: MCA002
+Event: Cultural Fest
+
+3. Name: Aman
+Register Number: MCA003
+Event: Sports Day
+
+4. Name: Arjun
+Register Number: MCA004
+Event: Technical Fest
+
+5. Name: Kiran
+Register Number: MCA005
+Event: Cultural Fest
